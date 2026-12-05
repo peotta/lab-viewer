@@ -9,11 +9,6 @@
  "arquivoLab": "^lab(\\d+)\\.md$",
  "referencias": [],
  "repositorio": "https://github.com/peotta/ravens",
- "rodape": [
-  "Prof. Dr. Laerte Peotta de Melo - Ravens Research Group on Advanced Vulnerability Exploration and Network Security.",
-  "Universidade de Brasília (UnB)",
-  "Conteúdo elaborado com apoio de IA generativa, sob revisão do autor."
- ],
  "planoRotulo": "Página principal",
  "planoUrl": "https://peotta.github.io/guias/ravens.html",
  "readmeUrl": "https://github.com/peotta/ravens#readme",

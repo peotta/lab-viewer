@@ -25,12 +25,6 @@ export function Layout() {
     window.scrollTo({ top: 0 });
   }, [pathname]);
 
-  // Rodapé configurável por disciplina (campo "rodape" do config); o padrão identifica a disciplina.
-  const rodape = meta.rodape ?? [
-    `${meta.instituicao} · ${meta.departamento} · ${meta.codigo} - ${meta.nome} · Prof. Dr. Laerte Peotta de Melo`,
-    'Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.',
-  ];
-
   return (
     <div className="flex min-h-screen flex-col">
       <a href="#conteudo" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:text-accent-ink">
@@ -72,11 +66,18 @@ export function Layout() {
       </main>
 
       <footer className="border-t border-line bg-surface">
-        <div className="mx-auto max-w-[92rem] space-y-2 px-4 py-4 text-center text-sm text-muted">
-          {rodape.map((linha) => (
-            <p key={linha}>{linha}</p>
-          ))}
-        </div>
+        <p className="mx-auto max-w-[92rem] px-4 py-4 text-center text-sm text-muted">
+          {meta.instituicao} · {meta.departamento} · {meta.codigo} - {meta.nome} · Prof. Dr. Laerte Peotta de Melo •{' '}
+          <a href="https://peotta.github.io" className="underline hover:text-ink">
+            peotta.github.io
+          </a>{' '}
+          •{' '}
+          <a href={meta.repositorio} target="_blank" rel="noopener noreferrer" className="underline hover:text-ink">
+            {meta.repositorio.replace('https://', '')} ↗
+          </a>
+          <br />
+          Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.
+        </p>
       </footer>
     </div>
   );
