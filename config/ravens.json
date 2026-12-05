@@ -1,0 +1,33 @@
+{
+ "codigo": "RAVENS",
+ "nome": "Laboratórios de Redes e Segurança",
+ "semestre": "2027/1",
+ "instituicao": "Universidade de Brasília (UnB)",
+ "departamento": "Departamento de Engenharia Elétrica (ENE)",
+ "labsDir": "labs",
+ "imagesDir": "images",
+ "arquivoLab": "^lab(\\d+)\\.md$",
+ "referencias": [],
+ "repositorio": "https://github.com/peotta/ravens",
+ "planoRotulo": "Página principal",
+ "planoUrl": "https://peotta.github.io/guias/ravens.html",
+ "readmeUrl": "https://github.com/peotta/ravens#readme",
+ "grupos": [
+  {
+   "titulo": "Criptografia Aplicada: Simétrica, Assimétrica e Pós-Quântica",
+   "sigla": "C1",
+   "labs": [1, 2, 3]
+  },
+  {
+   "titulo": "Serviços de Rede e Ambiente de Laboratório",
+   "sigla": "C2",
+   "labs": [4, 5, 6]
+  },
+  {
+   "titulo": "Ambiente de Segurança Ofensiva: Kali e Metasploitable",
+   "sigla": "C3",
+   "labs": [7, 8]
+  }
+ ],
+ "pastaRoteiros": "labs"
+}

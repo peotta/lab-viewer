@@ -29,6 +29,7 @@ export interface Meta {
   departamento: string;
   repositorio: string;
   planoUrl: string;
+  planoRotulo?: string; // texto do link do cabeçalho (padrão: Plano de ensino)
   readmeUrl: string;
   grupos: Grupo[];
   unidade?: string; // ex.: Laboratório, Experimento

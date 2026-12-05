@@ -44,7 +44,7 @@ export function Layout() {
               {unidadePlural}
             </Link>
             <a href={meta.planoUrl} className="rounded-lg px-3 py-1 font-semibold hover:bg-white/10">
-              Plano de ensino
+              {meta.planoRotulo ?? 'Plano de ensino'}
             </a>
             <a href={meta.repositorio} target="_blank" rel="noopener noreferrer" className="rounded-lg px-3 py-1 font-semibold hover:bg-white/10">
               Repositório<span className="sr-only"> (abre em nova aba)</span>
@@ -67,7 +67,16 @@ export function Layout() {
 
       <footer className="border-t border-line bg-surface">
         <p className="mx-auto max-w-[92rem] px-4 py-4 text-center text-sm text-muted">
-          {meta.instituicao} · {meta.departamento} · {meta.codigo} - {meta.nome} · Prof. Dr. Laerte Peotta de Melo
+          {meta.instituicao} · {meta.departamento} · {meta.codigo} - {meta.nome} · Prof. Dr. Laerte Peotta de Melo •{' '}
+          <a href="https://peotta.github.io" className="underline hover:text-ink">
+            peotta.github.io
+          </a>{' '}
+          •{' '}
+          <a href={meta.repositorio} target="_blank" rel="noopener noreferrer" className="underline hover:text-ink">
+            {meta.repositorio.replace('https://', '')} ↗
+          </a>
+          <br />
+          Conteúdo elaborado com apoio de IA generativa, sob revisão do autor.
         </p>
       </footer>
     </div>
