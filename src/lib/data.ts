@@ -29,6 +29,7 @@ export interface Meta {
   departamento: string;
   repositorio: string;
   planoUrl: string;
+  rodape?: string[]; // linhas do rodapé (padrão: dados da disciplina)
   planoRotulo?: string; // texto do link do cabeçalho (padrão: Plano de ensino)
   readmeUrl: string;
   grupos: Grupo[];
