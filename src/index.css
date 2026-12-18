@@ -45,6 +45,26 @@
   --m4: #f2a65a;
 }
 
+/* Bloco de terminal: fundo azul inspirado no PowerShell, igual nos temas claro e escuro. */
+.terminal {
+  --t-bg: #1b4a7f;
+  --t-bar: #133a66;
+  --t-label: #9fc6e8;
+  --t-fg: #e8eef7;
+  --t-out: #dbe5f2;
+  --t-cmd: #f9f1a5;
+  --t-ip: #61d6d6;
+  --t-iface: #c6a8ff;
+  --t-num: #f6b26b;
+  --t-flag: #9cdcfe;
+  --t-str: #a8e6a1;
+  --t-op: #ff9e64;
+  --t-neg: #ffadad;
+  --t-priv: #ffa6dc;
+  --code-prompt: #7fd1a6;
+  --code-comment: #b3c6de;
+}
+
 @theme inline {
   --color-bg: var(--bg);
   --color-surface: var(--surface);
